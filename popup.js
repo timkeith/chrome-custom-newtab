@@ -5,6 +5,8 @@ git branch -M main
 git remote add origin git@github.com:/timkeith/chrome-custom-newtab.git
 git push -u origin main
 
+github repo create timkeith/chrome-custom-newtab --public --source=. --remote=origin --push
+
 const urlInput = document.getElementById("url");
 const status = document.getElementById("status");
 
