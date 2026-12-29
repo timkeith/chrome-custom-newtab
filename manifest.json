@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Per-Window New Tab",
+  "version": "1.0",
+  "description": "Set a custom New Tab URL for individual Chrome windows.",
+  "permissions": ["tabs", "storage"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Set New Tab URL for this Window"
+  }
+}
